@@ -57,7 +57,7 @@ def refine_text_with_gemini(raw_text: str, api_key: str) -> str:
         from google import genai
         client = genai.Client(api_key=api_key)
         response = client.models.generate_content(
-            model="gemini-2.5-flash",
+            model="gemini-3.5-flash-lite",
             contents=f"{SYSTEM_PROMPT}\n\nInput Text to refine:\n{raw_text}",
         )
         return response.text.strip().strip('"')
