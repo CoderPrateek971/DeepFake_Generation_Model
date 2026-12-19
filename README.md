@@ -53,7 +53,7 @@ DeepFake_Generation_Model/
 ## 🚀 Getting Started (Team Setup)
 
 ### 1. Prerequisites
-* **OS:** Linux (Ubuntu 20.04/22.04 recommended) or WSL2 on Windows
+* **OS:** Linux (Ubuntu 20.04/22.04 recommended) or WSL2 on Window
 * **GPU:** NVIDIA GPU with at least 12GB VRAM (CUDA 12.x supported)
 * **FFmpeg:** System-wide `ffmpeg` installed (`sudo apt install ffmpeg`)
 
